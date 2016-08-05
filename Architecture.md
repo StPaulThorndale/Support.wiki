@@ -1,0 +1,9 @@
+- Local network setup
+- Usage of Google Apps
+- Flowdoc
+- Rafiki, where he is and how he looks
+- Freshdesk (ticketing system)
+- GitHub
+- Sophos
+- Securly
+- Misc...
