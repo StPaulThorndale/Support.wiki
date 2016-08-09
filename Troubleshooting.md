@@ -1,0 +1,33 @@
+The purpose of this page is to describe troubleshooting symptoms, resolutions, and known issues.
+
+# Able to log in and see mouse, but no desktop or taskbar
+
+**Symptom:**
+
+_You are able to successfully login as any user, but after the login sequence, you only see a mouse. There is no desktop, taskbar and you cannot open Task Manager to launch `explorer.exe`. You also see a message similar to the following in Windows Event Viewer:_
+
+```
+Log Name: Application 
+Source: Microsoft-Windows-Winlogon 
+Event ID: 4006 
+Level: Warning 
+User: N/A 
+Computer: M1.Contoso.com 
+Description: 
+The Windows logon process has failed to spawn a user application. Application name: . Command line parameters: C:\Windows\system32\userinit.exe.
+```
+
+**Resolution:**
+
+1. Booted into **Safe Mode**.
+2. Run `lusrmgr.msc` and click **Groups**, then double-click **Users**.
+    - Ensure the following users are members of this group (add them if not):
+        - Authenticated Users
+        - INTERACTIVE
+3. Run `UserAccountControlSettings.exe`.
+    - Move the slider bar down to **Never notify** and click **OK** to save the change.
+4. Reboot the machine into **Normal** mode and verify the issue is resolved.
+
+**References**
+
+[Blank Desktop on Windows Vista or Windows Server 2008](https://support.microsoft.com/en-us/kb/970879)
