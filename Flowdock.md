@@ -30,10 +30,12 @@ Flowdock does not only have to be for IT Support questions/topics. Flowdock room
 1. Ask a question or share an idea on any topic at any time. Others will read the note as soon as they are available.
 2. Look for a previously answered question.
 
-Even if you need immediate assistance, give Flowdock a chance for someone to respond. If the answer is not obvious, directions for next steps can be provided.
+All questions/topics are valid to post, no matter how small or large.
+
+Even if you need immediate assistance, give Flowdock a chance for someone to respond. If the answer is not obvious, directions for next steps can be provided. If it is a recurring question, administrators can create an FAQ for reference.
 
 ## How to use Flowdock?
 
-bot example commands
-examples of when to use it
-Using mobile
+- Bot example commands
+- Examples of when to use it
+- Using the mobile app
