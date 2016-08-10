@@ -11,6 +11,14 @@ The transparency tightens the feedback loop, improves information sharing, and e
 
 ## Why Flowdock?
 
+It is beneficial to have IT experts as well as your fellow coworkers available at your fingertips. Flowdock balances the need to get information quickly with the fact that others are currently busy and may not be available immediately.
+
+For example, consider a typical school day when you need help with a computer question. You may not be able to ask someone on-staff immediately for help. This is a perfect opportunity to send a message to **@team** in Flowdock so that:
+
+1. Someone can respond as soon as they are available
+2. The question/answer can be recorded for future reference
+3. In case someone is available to help research but cannot respond right away, the question will have been posed and research can begin on the side.
+
 Not only can you interact with people in Flowdock, but an administrator can add robots
 
 ## When to use Flowdock?
