@@ -1,5 +1,3 @@
-# Flowdock
-
 The purpose of this page is to describe when, why and how to use **Flowdock**.
 
 ## What is Flowdock?
@@ -13,7 +11,7 @@ The transparency tightens the feedback loop, improves information sharing, and e
 
 ## Why Flowdock?
 
-Not only can you interact with people in Flowdock, but an administrator can add robots 
+Not only can you interact with people in Flowdock, but an administrator can add robots
 
 ## When to use Flowdock?
 
