@@ -7,7 +7,7 @@ a transparent chat room. This chat room connects the work needed, the work happe
 and the work done in a persistent location, accessible either via Windows/Mac application,
 web browser, or mobile Android/iOS application.
 
-The transparency tightens the feedback loop, improves information sharing, and enhances team collaboration. Not to mention cross-training and aja
+The transparency tightens the feedback loop, improves information sharing, encourages cross-training and enhances team collaboration.
 
 ## Why Flowdock?
 
@@ -20,6 +20,8 @@ For example, consider a typical school day when you need help with a computer qu
 3. In case someone is available to help research but cannot respond right away, the question will have been posed and research can begin on the side.
 
 Not only can you interact with people in Flowdock, but an administrator can add robots
+
+Flowdock does not only have to be for IT Support questions/topics. Flowdock rooms can be created for any topic. If you come up with an idea, create the room!
 
 ## When to use Flowdock?
 
