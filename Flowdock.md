@@ -19,7 +19,9 @@ For example, consider a typical school day when you need help with a computer qu
 2. The question/answer can be recorded for future reference
 3. In case someone is available to help research but cannot respond right away, the question will have been posed and research can begin on the side.
 
-Not only can you interact with people in Flowdock, but an administrator can add robots
+Not only can you interact with people in Flowdock, but an administrator can add robots...
+
+No need to set up a meeting or wait until someone can make it in to ask a question, simply post it in the respective Flowdock room to get a response much quicker.
 
 Flowdock does not only have to be for IT Support questions/topics. Flowdock rooms can be created for any topic. If you come up with an idea, create the room!
 
@@ -39,3 +41,4 @@ Even if you need immediate assistance, give Flowdock a chance for someone to res
 - Bot example commands
 - Examples of when to use it
 - Using the mobile app
+- https://www.flowdock.com/features
