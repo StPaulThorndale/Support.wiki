@@ -24,9 +24,17 @@ It is beneficial to have IT experts as well as your fellow coworkers available a
 1. Someone can respond as soon as they are available.
 2. The question/answer can be recorded for future reference.
 3. There is a rich **mobile application** for your phone available, so you can chat/observe on your mobile if your computer is down, or if you are simply interested in another conversation.
-3. In case someone is available to help research but cannot respond right away, the question will have been posed and research can begin on the side.
-4. Nothing is lost in translation (get the question written down as you think of it).
-5. As opposed to email, Flowdock provides superior formatting options. 
+4. In case someone is available to help research but cannot respond right away, the question will have been posed and research can begin on the side.
+5. Nothing is lost in translation (get the question written down as you think of it).
+6. As opposed to email, Flowdock provides superior formatting options.
+
+Here is an **example** of how **images** can be embedded in the chat:
+
+[[images/flowdock-images.png]]
+
+You can also post and view animated images directly in the chat:
+
+[[images/demo-gif.gif]]
 
 Not only can you interact with people in Flowdock, but you can also interact with **robots** to get automated responses and insight. As of today, there is one robot named **rafiki** joined to the **IT Support** Flowdock room. See the section below to learn more about **rafiki**.
 
