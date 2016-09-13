@@ -3,6 +3,7 @@ Typically, when a new computer is purchased, the following actions need to be ta
 - Take Inventory
     - Purpose
     - Primary Network Adapter MAC Address
+- Upgrade Operating System to Windows 10 (if applicable)
 - Join to Network Domain
 - Install Printers
 - Install Anti-Virus
