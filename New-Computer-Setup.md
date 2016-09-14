@@ -55,4 +55,4 @@ To inventory the new computer, the **Administrator** needs to record the physica
 
     [[images/chrome_a.png]]
 
-4. Chrome will install automatically and will load when it is done.
+4. Chrome will install automatically. If asked, **Set Chrome as your default browser.**
