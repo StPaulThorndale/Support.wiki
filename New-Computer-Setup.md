@@ -12,6 +12,8 @@ Typically, when a new computer is purchased, the following actions need to be ta
 - Install Google Chrome
 - Add **Domain Admins** to the local **Administrators** group
 
+***
+
 # Join Network Domain
 
 This section will describe the steps to join the network domain for the new computer.
