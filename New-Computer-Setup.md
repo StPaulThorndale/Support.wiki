@@ -18,8 +18,6 @@ Typically, when a new computer is purchased, the following actions need to be ta
 
 This section will describe the steps to join the network domain for the new computer.
 
-## Perform the Join
-
 1. Log in to the computer with the local **admin** account.
 2. Press the **Windows Key** on your keyboard. Type `sysdm.cpl` and press **Enter**. 
 3. In the **System Properties** window, click the **Change** button next to _To rename this computer or change its domain or workgroup..._
