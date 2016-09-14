@@ -9,4 +9,5 @@ Typically, when a new computer is purchased, the following actions need to be ta
     - To get the links to the Printer Drivers, use the command `rafiki important links`
 - Install Anti-Virus
 - Install Microsoft Office
+- Install Google Chrome
 - Add **Domain Admins** to the local **Administrators** group
