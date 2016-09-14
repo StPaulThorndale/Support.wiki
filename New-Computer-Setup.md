@@ -29,7 +29,7 @@ Click **OK** and restart the computer to save the changes.
 
 ## Grant Permissions
 
-1. Log in to the computer with the account **COMPUTERNAME\admin**.
+1. Log in to the computer with the local **admin** account.
 2. Press the **Windows Key** on your keyboard and type `lusrmgr.msc`. Press **Enter**.
 3. In the **lusrmgr** window, double-click **Groups**, then double-click **Administrators**.
 4. In the **Administrators Properties** window, click the **Add** button.
