@@ -12,9 +12,11 @@ Typically, when a new computer is purchased, the following actions need to be ta
 - Install Google Chrome
 - Add **Domain Admins** to the local **Administrators** group
 
-# Join the Domain
+# Join Network Domain
 
-# Join the Domain
+This section will describe the steps to join the network domain for the new computer.
+
+## Perform the Join
 
 1. Press the **Windows Key** on your keyboard and type `sysdm.cpl`. Press **Enter**. 
 2. In the **System Properties** window, click the **Change** button next to _To rename this computer or change its domain or workgroup..._
@@ -22,7 +24,7 @@ Typically, when a new computer is purchased, the following actions need to be ta
 
 Click **OK** and restart the computer to save the changes.
 
-# Grant Permissions
+## Grant Permissions
 
 1. Log in to the computer with the account **COMPUTERNAME\admin**.
 2. Press the **Windows Key** on your keyboard and type `lusrmgr.msc`. Press **Enter**.
