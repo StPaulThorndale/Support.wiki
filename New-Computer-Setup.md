@@ -45,3 +45,15 @@ To inventory the new computer, the **Administrator** needs to record the physica
     [[images/mac_addr.gif]]
 
 3. Send this value to the **Administrator**.
+
+***
+
+# Install Google Chrome
+
+1. Press the **Windows Key** on your keyboard. Type `www.google.com/Chrome` and press **Enter**.
+2. Click **Download now** and then **Accept and install** to start the installation.
+3. When the `ChromeSetup.exe` file is downloaded, click **Run**.
+
+    [[images/chrome_a.png]]
+
+4. Chrome will install automatically and will load when it is done.
