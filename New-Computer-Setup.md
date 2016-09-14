@@ -8,7 +8,6 @@ Typically, when a new computer is purchased, the following actions need to be ta
 - Install Anti-Virus
 - Install Microsoft Office
 - Install Google Chrome
-- Add **Domain Admins** to the local **Administrators** group
 
 ***
 
