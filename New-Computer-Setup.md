@@ -1,5 +1,7 @@
 Typically, when a new computer is purchased, the following actions need to be taken:
 
+# Table of Contents
+
 - [Verify Operating System Version](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#verify-operating-system-version)
 - [Typical Windows 10 Setup Questions and Answers](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#typical-windows-10-setup-questions-and-answers)
     - [Hi there](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#hi-there)
