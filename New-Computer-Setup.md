@@ -2,6 +2,7 @@ Typically, when a new computer is purchased, the following actions need to be ta
 
 - Verify Operating System Version
 - Typical Windows 10 Setup Questions and Answers
+- Run Updates
 - Join Network Domain
 - Record MAC Address
 - Install **Printers**
@@ -101,6 +102,15 @@ Click **No thanks, maybe later**
 At this point, Windows 10 will continue setting itself up automatically. Please wait until this process is completed.
 
 After the process is completed, the PC should boot into Windows. If you see a splash screen asking for further setup, just remember that you will not need to register.
+
+***
+
+# Run Updates
+
+Check for updates and install them. To do this:
+
+1. Press the **Windows Key** on your keyboard. Type `updates` and press Enter.
+2. In the window that appears, click **Check for updates** and allow the computer to **check** and **install** them.
 
 ***
 
