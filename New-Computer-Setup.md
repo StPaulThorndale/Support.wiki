@@ -131,7 +131,7 @@ This section will describe the steps to join the network domain for the new comp
 5. Click **OK**, close the dialog boxes and restart the computer to save the changes.
 6. After the computer reboots, try logging in with your domain account. While logging in, you may need to click **Other user** and then enter your user name to successfully log in.
 
-*** Record MAC Address
+### Record MAC Address
 
 To inventory the new computer, the **Administrator** needs to record the physical network card address of the primary network connection, to help in future troubleshooting if needed. Follow the steps below to get the **Physical Address** to send to the **Administrator**:
 
