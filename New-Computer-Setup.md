@@ -146,7 +146,7 @@ To inventory the new computer, the **Administrator** needs to record the physica
 
 # Install Google Chrome
 
-1. Press the **Windows Key** on your keyboard. Type `www.google.com/Chrome` and press **Enter**.
+1. Press the **Windows Key** on your keyboard. Type www.google.com/Chrome and press **Enter**.
 2. Click **Download now** and then **Accept and install** to start the installation.
 3. When the `ChromeSetup.exe` file is downloaded, click **Run**.
 
