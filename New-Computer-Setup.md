@@ -1,15 +1,23 @@
 Typically, when a new computer is purchased, the following actions need to be taken:
 
-- Verify Operating System Version
-- Typical Windows 10 Setup Questions and Answers
-- Run Updates
-- Join Network Domain
-- Record MAC Address
-- Install **Printers**
-    - To get the links to the Printer Drivers, use the command `rafiki important links`
-- Install Anti-Virus
-- Install Microsoft Office
-- Install Google Chrome
+- [Verify Operating System Version](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#verify-operating-system-version)
+- [Typical Windows 10 Setup Questions and Answers](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#typical-windows-10-setup-questions-and-answers)
+    - [Hi there](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#hi-there)
+    - [Let's get connected](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#lets-get-connected)
+    - [Get going fast/Customize settings](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#get-going-fastcustomize-settings)
+        - [Personalization](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#personalization)
+        - [Location](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#location)
+        - [Connectivity and error reporting](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#connectivity-and-error-reporting)
+        - [Browser, protection, and update](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#browser-protection-and-update)
+    - [Who owns this PC?](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#who-owns-this-pc)
+    - [Choose how you'll connect](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#choose-how-youll-connect)
+    - [Create an account for this PC](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#create-an-account-for-this-pc)
+    - [Welcome to Windows Hello!](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#welcome-to-windows-hello)
+    - [Register and Protect](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#register-and-protect)
+    - [Setup Complete](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#setup-complete)
+- [Run Updates](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#run-updates)
+- [Join Network Domain](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#join-network-domain)
+- [Install Google Chrome](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#install-google-chrome)
 
 ***
 
