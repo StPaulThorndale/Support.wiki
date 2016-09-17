@@ -1,6 +1,7 @@
 Typically, when a new computer is purchased, the following actions need to be taken:
 
 - Verify Operating System Version
+- Typical Windows 10 Setup Questions and Answers
 - Join Network Domain
 - Record MAC Address
 - Install **Printers**
@@ -14,6 +15,92 @@ Typically, when a new computer is purchased, the following actions need to be ta
 # Verify Operating System Version
 
 Typically any new computer purchased should either come with **Windows 10** preinstalled, or come with a DVD that will allow you to install **Windows 10**.
+
+***
+
+# Typical Windows 10 Setup Questions and Answers
+
+When you receive a new computer with Windows 10 installed, typically it will ask you setup questions when it is first powered on. You should only need to answer these questions one time when it is first set up.
+
+Use the table below as a guide when answering the questions. Below we attempted to split it up by section to make it easier to follow, but remember your setup may look a bit different:
+
+## Hi there
+
+Question|Answer
+--------|------
+**What's your home country/region?**|United States
+**What's your preferred app language?**|English (United States)
+**What keyboard layout would you like to use?**|US
+**What time zone are you in?**|(UTC-06:00) Central Time (US & Canada)
+
+## Let's get connected
+
+Connect to the Wi-Fi network you will be using on a daily basis.
+
+## Get going fast/Customize settings
+
+Click **Customize settings**. Then for each section:
+
+### Personalization
+
+Question|Answer
+--------|------
+**Personalize your speech...**|Off
+**Send typing and inking data...**|Off
+**Let apps use your advertising ID...**|Off
+**Let Skype (if installed) help you...**|Off
+
+### Location
+
+Question|Answer
+--------|------
+**Turn on Find My Device...**|Off
+
+### Connectivity and error reporting
+
+Question|Answer
+--------|------
+**Automatically connect to suggested...**|Off
+**Automatically connect to networks...**|Off
+**Automatically connect to hotspots...**|Off
+**Send full error and diagnostic...**|Off
+
+### Browser, protection, and update
+
+Question|Answer
+--------|------
+**Use SmartScreen online services...**|On
+**Use page prediction to improve reading...**|Off
+**Get updates from and send...**|Off
+
+## Who owns this PC?
+
+Select **My work or school owns it** and click **Next**
+
+## Choose how you'll connect
+
+Select **Join a local Active Directory domain** and click **Next**
+
+## Create an account for this PC
+
+Question|Answer
+--------|------
+**Who's going to use this PC?**|admin
+**Enter password**|_Ask domain administrator for password_
+
+## Welcome to Windows Hello!
+
+Click **No thanks, maybe later**
+
+## Register and Protect
+
+**Uncheck all boxes** and click **Next**
+
+## Setup Complete
+
+At this point, Windows 10 will continue setting itself up automatically. Please wait until this process is completed.
+
+After the process is completed, the PC should boot into Windows. If you see a splash screen asking for further setup, just remember that you will not need to register.
 
 ***
 
