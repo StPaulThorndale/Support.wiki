@@ -1,0 +1,1 @@
+The SPLC network uses [Securly Web Filtering](http://www.securly.com/) to filter public internet website access. 
