@@ -1,8 +1,10 @@
 The SPLC network uses [Securly Web Filtering](http://www.securly.com/) to filter public internet website access.
 
-In order for your machine to have working internet access, you must have the Securly certificate installed on your machine to allow the connection. There are two ways you can ensure you get connected properly:
+In order for your machine to have working internet access, you must have the Securly certificate installed on your machine to allow the connection. There are two ways you can ensure you get connected properly. The first way is to join the machine to the Active Directory (the [GPO](https://support.securly.com/hc/en-us/articles/206688537-Push-Securly-SSL-Certificate-with-Active-Directory-GPO) is already created), or to manually install on the individual machine. 
 
-1. Join your Windows-based machine to the SPLC domain, or
+See below for details:
+
+1. Join your Windows-based machine to the SPLC domain (ask an administrator), or
 2. Install the **Securly** certificate using one of the following methods (depending on the device you are using):
     1. [Windows](https://support.securly.com/hc/en-us/articles/206082128-Securly-SSL-certificate-manual-install-in-Internet-Explorer)
     2. [Firefox Browser](https://support.securly.com/hc/en-us/articles/206081608-Securly-SSL-certificate-manual-install-and-verification-in-Firefox)
