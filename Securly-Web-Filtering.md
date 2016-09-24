@@ -5,5 +5,5 @@ In order for your machine to have working internet access, you must have the Sec
 1. Join your Windows-based machine to the SPLC domain, or
 2. Install the **Securly** certificate using one of the following methods (depending on the device you are using):
     1. [Firefox Browser](https://support.securly.com/hc/en-us/articles/206081608-Securly-SSL-certificate-manual-install-and-verification-in-Firefox)
-    2. Apple [Mac OS](https://support.securly.com/hc/en-us/articles/206058318-Securly-SSL-certificate-manual-install-in-Mac-OS-X) or [iOS](https://support.securly.com/hc/en-us/articles/206978437-Deploying-Securly-SSL-certificates-manually-to-iOS)
+    2. Apple [MacOS](https://support.securly.com/hc/en-us/articles/206058318-Securly-SSL-certificate-manual-install-in-Mac-OS-X) or [iOS](https://support.securly.com/hc/en-us/articles/206978437-Deploying-Securly-SSL-certificates-manually-to-iOS)
     3. TBD
