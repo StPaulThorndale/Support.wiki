@@ -4,8 +4,8 @@ The purpose of this page is to describe when, why and how to use **Flowdock**.
 
 There are a few ways you can install and use Flowdock:
 
-1. **(Recommended)** Download the desktop application at https://www.flowdock.com/download
-2. Open a web browser and go to https://www.flowdock.com/app
+1. **(Recommended)** Download the desktop application at https://www.flowdock.com/download (choose your operating system)
+2. Open a web browser (preferably **Google Chrome**) and go to https://www.flowdock.com/app
 3. Go to the App store on your mobile device. Search for **Flowdock** and install it.
 
 # What is Flowdock?
