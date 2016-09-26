@@ -122,3 +122,11 @@ There is a robot named **rafiki** joined to the **IT Support** Flowdock room to 
     ```
 
 Think of **rafiki** as a 24/7 employee that is always there to help. If **rafiki** is unable to help, tell the **IT Support** room to see if it is possible to update its code.
+
+# Installing Flowdock
+
+There are a few ways you can install and use Flowdock:
+
+1. **(Recommended)** Download the desktop application at https://www.flowdock.com/download
+2. Open a web browser and go to https://www.flowdock.com/app
+3. Go to the App store on your mobile device. Search for **Flowdock** and install it.
