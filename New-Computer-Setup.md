@@ -150,3 +150,15 @@ To inventory the new computer, the **Administrator** needs to record the physica
     [[images/mac_addr.gif]]
 
 3. Send this value to the **Administrator**.
+
+# Install Sophos
+
+Ask an administrator how to install **Sophos**.
+
+# Install Word Processing Software
+
+Ask an administrator how to install **Microsoft Office**.
+
+# Install Printers
+
+If needed, install printers to your machine using [these instructions](https://github.com/StPaulThorndale/Support/wiki/Printer-Install).
