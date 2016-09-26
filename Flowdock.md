@@ -1,6 +1,14 @@
 The purpose of this page is to describe when, why and how to use **Flowdock**.
 
-## What is Flowdock?
+# Installing Flowdock
+
+There are a few ways you can install and use Flowdock:
+
+1. **(Recommended)** Download the desktop application at https://www.flowdock.com/download
+2. Open a web browser and go to https://www.flowdock.com/app
+3. Go to the App store on your mobile device. Search for **Flowdock** and install it.
+
+# What is Flowdock?
 
 **Flowdock** is a collaboration tool that connects people, tools and processes into
 a transparent chat room. This chat room connects the work needed, the work happening,
@@ -9,7 +17,7 @@ web **browser**, or mobile Android/iOS **application**.
 
 The transparency tightens the feedback loop, improves information sharing, encourages cross-training and enhances team collaboration.
 
-## Why Flowdock?
+# Why Flowdock?
 
 **To put it short:** communication on key IT-related topics needed improvement to get answers more quickly and to hopefully share information with others who are interested. The following methods are **not** an effective form of communication for IT-related topics:
 
@@ -42,7 +50,7 @@ Not only can you interact with people in Flowdock, but you can also interact wit
 
 Flowdock does not only have to be for IT Support questions/topics. Flowdock rooms **can be created for any topic**. If you come up with an idea, create or propose the room name!
 
-## When to use Flowdock?
+# When to use Flowdock?
 
 **All of the time!** The point of Flowdock is to:
 
@@ -53,7 +61,7 @@ All questions/topics **are valid** to post, no matter how small or large.
 
 Even if you need immediate assistance, give Flowdock a chance for someone to respond. If the answer is not obvious, directions for next steps can be provided. If it is a recurring question, administrators can create an FAQ for reference.
 
-## How to use Flowdock?
+# How to use Flowdock?
 
 The easiest way to see how **Flowdock** can be used is by visiting https://www.flowdock.com/features. Here you will learn about what it can do as well as see some examples of best practices.
 
@@ -61,7 +69,7 @@ There is also a rich mobile app you can download to your phone to participate in
 
 [[images/mobile-app.png]]
 
-## What is the robot named rafiki?
+# What is the robot named rafiki?
 
 There is a robot named **rafiki** joined to the **IT Support** Flowdock room to help with some more automated tasks. The following section shows a few examples of what you can ask **rafiki**:
 
@@ -122,11 +130,3 @@ There is a robot named **rafiki** joined to the **IT Support** Flowdock room to 
     ```
 
 Think of **rafiki** as a 24/7 employee that is always there to help. If **rafiki** is unable to help, tell the **IT Support** room to see if it is possible to update its code.
-
-# Installing Flowdock
-
-There are a few ways you can install and use Flowdock:
-
-1. **(Recommended)** Download the desktop application at https://www.flowdock.com/download
-2. Open a web browser and go to https://www.flowdock.com/app
-3. Go to the App store on your mobile device. Search for **Flowdock** and install it.
