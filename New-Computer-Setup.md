@@ -21,6 +21,7 @@ Typically, when a new computer is purchased, the following actions need to be ta
 - [Install Antivirus](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#install-antivirus)
 - [Install Word Processing Software](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#install-word-processing-software)
 - [Install Printers](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#install-printers)
+- [Install Flowdock](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#install-flowdock)
 - [Run Updates](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#run-updates)
 
 ***
@@ -156,6 +157,10 @@ Ask an administrator how to install **Microsoft Office**.
 # Install Printers
 
 If needed, install printers to your machine using [these instructions](https://github.com/StPaulThorndale/Support/wiki/Printer-Install).
+
+# Install Flowdock
+
+To install **Flowdock**, follow [these instructions](https://github.com/StPaulThorndale/Support/wiki/Flowdock#installing-flowdock).
 
 # Run Updates
 
