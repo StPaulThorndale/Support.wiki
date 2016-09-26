@@ -17,8 +17,11 @@ Typically, when a new computer is purchased, the following actions need to be ta
     - [Welcome to Windows Hello!](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#welcome-to-windows-hello)
     - [Register and Protect](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#register-and-protect)
     - [Setup Complete](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#setup-complete)
-- [Run Updates](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#run-updates)
 - [Join Network Domain](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#join-network-domain)
+- [Install Antivirus](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#install-antivirus)
+- [Install Word Processing Software](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#install-word-processing-software)
+- [Install Printers](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#install-printers)
+- [Run Updates](https://github.com/StPaulThorndale/Support/wiki/New-Computer-Setup#run-updates)
 
 ***
 
@@ -114,15 +117,6 @@ After the process is completed, the PC should boot into Windows. If you see a sp
 
 ***
 
-# Run Updates
-
-Check for updates and install them. To do this:
-
-1. Press the **Windows Key** on your keyboard. Type `updates` and press Enter.
-2. In the window that appears, click **Check for updates** and allow the computer to **check** and **install** them.
-
-***
-
 # Join Network Domain
 
 This section will describe the steps to join the network domain for the new computer.
@@ -151,7 +145,7 @@ To inventory the new computer, the **Administrator** needs to record the physica
 
 3. Send this value to the **Administrator**.
 
-# Install Sophos
+# Install Antivirus
 
 Ask an administrator how to install **Sophos**.
 
@@ -162,3 +156,12 @@ Ask an administrator how to install **Microsoft Office**.
 # Install Printers
 
 If needed, install printers to your machine using [these instructions](https://github.com/StPaulThorndale/Support/wiki/Printer-Install).
+
+***
+
+# Run Updates
+
+Check for updates and install them. To do this:
+
+1. Press the **Windows Key** on your keyboard. Type `updates` and press Enter.
+2. In the window that appears, click **Check for updates** and allow the computer to **check** and **install** them.
