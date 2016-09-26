@@ -157,8 +157,6 @@ Ask an administrator how to install **Microsoft Office**.
 
 If needed, install printers to your machine using [these instructions](https://github.com/StPaulThorndale/Support/wiki/Printer-Install).
 
-***
-
 # Run Updates
 
 Check for updates and install them. To do this:
