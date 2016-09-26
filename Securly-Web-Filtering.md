@@ -6,8 +6,8 @@ See below for details:
 
 1. Join your Windows-based machine to the SPLC domain (ask an administrator), or if you cannot do this,
 2. Install the **Securly** certificate using one of the following methods (depending on the device you are using):
-    1. [Windows](https://support.securly.com/hc/en-us/articles/206082128-Securly-SSL-certificate-manual-install-in-Internet-Explorer)
-    2. [Firefox Browser](https://support.securly.com/hc/en-us/articles/206081608-Securly-SSL-certificate-manual-install-and-verification-in-Firefox)
+    1. Windows [Internet Explorer](https://support.securly.com/hc/en-us/articles/206082128-Securly-SSL-certificate-manual-install-in-Internet-Explorer) or [Chrome](https://support.securly.com/hc/en-us/articles/206081828-Securly-SSL-certificate-manual-install-in-Chrome)
+    2. [Firefox Browser](https://support.securly.com/hc/en-us/articles/206081608-Securly-SSL-certificate-manual-install-and-verification-in-Firefox) (all Operating Systems)
     3. [Android](https://support.securly.com/hc/en-us/articles/212869927-Android-Certificate-Manual-Install)
     4. Apple [MacOS](https://support.securly.com/hc/en-us/articles/206058318-Securly-SSL-certificate-manual-install-in-Mac-OS-X) or [iOS](https://support.securly.com/hc/en-us/articles/206978437-Deploying-Securly-SSL-certificates-manually-to-iOS)
     5. [Chromebook](https://support.securly.com/hc/en-us/articles/207017547-Securly-for-Chromebooks-Setup)
