@@ -4,7 +4,7 @@ In order for your machine to have working internet access, you must have the Sec
 
 See below for details:
 
-1. Join your Windows-based machine to the SPLC domain (ask an administrator), or
+1. Join your Windows-based machine to the SPLC domain (ask an administrator), or if you cannot do this,
 2. Install the **Securly** certificate using one of the following methods (depending on the device you are using):
     1. [Windows](https://support.securly.com/hc/en-us/articles/206082128-Securly-SSL-certificate-manual-install-in-Internet-Explorer)
     2. [Firefox Browser](https://support.securly.com/hc/en-us/articles/206081608-Securly-SSL-certificate-manual-install-and-verification-in-Firefox)
