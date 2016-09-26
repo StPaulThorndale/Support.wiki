@@ -17,7 +17,7 @@
 6. In the **Install From Disk** window, click **Browse**.
 7. Depending on your PC, copy and paste the directory location an administrator provides you into the **File name** field. Then select the correct driver for either the **Black & White** or **Color** printer:
 
-        Type|Manufacturer|Printers
+        Type|Manufacturer|Printer
         ----|------------|--------
         **Black & White**|Ricoh|RICOH Aficio MP 6002 PCL 6
         **Color**|Ricoh|RICOH Aficio MP C4502 PCL 6
