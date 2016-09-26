@@ -15,18 +15,14 @@
 
 5. In the **Install the printer driver** window, click **Have Disk...**
 6. In the **Install From Disk** window, click **Browse**.
-7. Depending on your PC, copy and paste the directory location an administrator provides you into the **File name** field. Then:
-    1. If you are installing the **Black and White** printer, select the following:
+7. Depending on your PC, copy and paste the directory location an administrator provides you into the **File name** field. Then select the correct driver for either the **Black & White** or **Color** printer:
 
-        Manufacturer|Printers
-        ------------|--------
-        Ricoh|RICOH Aficio MP 6002 PCL 6
-
-    2. If you are installing the **Color** printer, select the following:
-
-        Manufacturer|Printers
-        ------------|--------
-        Ricoh|RICOH Aficio MP C4502 PCL 6
+        Type|Manufacturer|Printers
+        ----|------------|--------
+        **Black & White**|Ricoh|RICOH Aficio MP 6002 PCL 6
+        **Color**|Ricoh|RICOH Aficio MP C4502 PCL 6
 
 8. In the **Type a printer name** window, type a name that indicates this is either the **B&W** or **Color** printer and then click **Next**.
-9. The printer will now install. If you are asked, click **Yes/OK** to proceed with the install. Once it is completed, click **Finish**.
+9. The printer will now install. If you are asked, click **Yes/OK** to proceed with the install. 
+10. If you are prompted, select **Do not share this printer**.
+11. Click **Finish** to exit.
