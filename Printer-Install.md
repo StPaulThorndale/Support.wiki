@@ -8,7 +8,7 @@
     ---------|-----
     **Device type**|Autodetect
     **Hostname or IP address**|_Get the IP Address of the B&W or Color printer_
-    **Port name**|_Leave empty_
+    **Port name**|_Use the same IP Address_
     **Query the printer and automatically select the driver to use**|Uncheck
 
     Click **Next**.
