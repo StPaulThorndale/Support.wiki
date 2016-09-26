@@ -7,7 +7,7 @@
     Parameter|Value
     ---------|-----
     **Device type**|Autodetect
-    **Hostname or IP address**|_Get the IP of the B&W or Color printer_
+    **Hostname or IP address**|_Get the IP Address of the B&W or Color printer_
     **Port name**|_Leave empty_
     **Query the printer and automatically select the driver to use**|Uncheck
 
@@ -26,7 +26,7 @@
 
         Manufacturer|Printers
         ------------|--------
-        Ricoh|TBD
+        Ricoh|RICOH Aficio MP C4502 PCL 6
 
 8. In the **Type a printer name** window, type a name that indicates this is either the **B&W** or **Color** printer and then click **Next**.
 9. The printer will now install. If you are asked, click **Yes/OK** to proceed with the install. Once it is completed, click **Finish**.
