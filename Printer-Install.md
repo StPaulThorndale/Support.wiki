@@ -1,3 +1,7 @@
+To install the printer at SPLC, scroll down to the section that matches your computer's operating system.
+
+# Windows
+
 1. Type **WindowsKey + R** and type `control printers`. Press **Enter**.
 2. Click **Add printer**.
 3. Click **The printer that I want isn't listed**.
@@ -26,3 +30,7 @@
 9. The printer will now install. If you are asked, click **Yes/OK** to proceed with the install. 
 10. If you are prompted, select **Do not share this printer**.
 11. Click **Finish** to exit.
+
+# Mac OS X
+
+**TBD**
