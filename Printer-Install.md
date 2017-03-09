@@ -1,5 +1,7 @@
 To install the printer at SPLC, scroll down to the section that matches your computer's operating system.
 
+- [Windows](https://github.com/StPaulThorndale/Support/wiki/Printer-Install#windows)
+
 # Windows
 
 1. Type **WindowsKey + R** and type `control printers`. Press **Enter**.
