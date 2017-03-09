@@ -1,6 +1,7 @@
 To install the printer at SPLC, scroll down to the section that matches your computer's operating system.
 
 - [Windows](https://github.com/StPaulThorndale/Support/wiki/Printer-Install#windows)
+- [Mac OS X](https://github.com/StPaulThorndale/Support/wiki/Printer-Install#mac-os-x)
 
 # Windows
 
