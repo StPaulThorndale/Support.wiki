@@ -36,4 +36,35 @@ To install the printer at SPLC, scroll down to the section that matches your com
 
 # Mac OS X
 
-**TBD**
+1. In the top-left corner, click the **Apple Logo --> System Preferences**.
+2. Select **Printers & Scanners**.
+3. If the printer you are trying to add already exists in the list, select it and click the minus **(-)** symbol to remove it.
+4. Click the **(+)** symbol to open the **Add** dialog.
+5. At the top of the **Add** dialog, select **IP** and enter the following information:
+
+    - For the **Black & White** printer:
+
+        Parameter|Value
+        ---------|-----
+        **Address**|192.168.75.243
+        **Protocol**|Line Printer Daemon - LPD
+        **Queue**|_blank_
+        **Name**|Ricoh Aficio MP 6002 (B&W)
+        **Location**|_blank_
+        **Use**|Generic PCL Printer
+        **Click the Add button**| 
+
+    - For the **Color** printer:
+
+        Parameter|Value
+        ---------|-----
+        **Address**|192.168.75.244
+        **Protocol**|Line Printer Daemon - LPD
+        **Queue**|_blank_
+        **Name**|Ricoh Aficio MP C4502 (Color)
+        **Location**|_blank_
+        **Use**|Generic PCL Printer
+        **Click the Add button**| 
+
+6. If prompted, select the **Duplexer** option and click **OK**.
+7. Try printing a test page to the printer.
