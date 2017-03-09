@@ -36,6 +36,12 @@ To install the printer at SPLC, scroll down to the section that matches your com
 
 # Mac OS X
 
+Mac OS X computers send printer information via [Postscript](https://www.howtogeek.com/100016/printing-what-is-postscript/) and the [Ricoh Aficio MP 6002](http://support.ricoh.com/bb/html/dr_ut_e/ra/model/mp6002_7502_9002/mp6002_7502_9002en.htm) and [Ricoh Aficio MP C4502](http://support.ricoh.com/bb/html/dr_ut_e/ra/model/mpc450/mpc450en.htm) printers currently running at SPLC do not support Postscript out of the box, even though they have drivers listed on their website.
+
+To print from Mac OS X natively, a Postscript card/module would need to be installed on the printers, [as hinted here](https://discussions.apple.com/message/13221220). There is possibly a way to get around this requirement by using the instructions below. Otherwise, a more involved method (like [this one](https://discussions.apple.com/message/26678375#26678375)) would need to be crafted.
+
+Try using the instructions below to add the SPLC printers to your Mac OS X.
+
 1. In the top-left corner, click the **Apple Logo --> System Preferences**.
 2. Select **Printers & Scanners**.
 3. If the printer you are trying to add already exists in the list, select it and click the minus **(-)** symbol to remove it.
