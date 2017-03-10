@@ -119,7 +119,26 @@ We can use the steps above in the [Black & White Installation](https://github.co
     4. For **Connection**, enter `lpd://192.168.75.244/lp` and click **Continue**.
     5. For **Name**, enter `RicohColor`, leave all other fields empty and click **Continue**.
     6. In the **Make** selection box, choose `Generic` and click **Continue**.
-    7. In the **Model** selection box, choose `Generic PCL Laster Printer (en)`. Then download 
+    7. In the **Model** selection box, choose `Generic PCL Laster Printer (en)`. Then for **Provide a PPD File**, download and choose the file [Generic-PCL_6_PCL_XL_Printer-pxlcolor.ppd](https://github.com/StPaulThorndale/Support/releases/download/0.1/Generic-PCL_6_PCL_XL_Printer-pxlcolor.ppd). Next, click **Add Printer**.
+    8. ...
+
+7. **Under Construction**. Under "General", choose "Normal" for "Print Quality". Then select your choice for "Double-sided Printing" -> Click Set Default Options -> Close Browser
+
+8. Copy and paste the following command into **Terminal** and press **ENTER**.
+
+    ```
+    sudo sh -c 'echo "Sandboxing Relaxed" >> /etc/cups/cups-files.conf'
+    ```
+
+    - Type your computer password and press **ENTER** if prompted._
+
+9. Copy and paste the following command into **Terminal** and press **ENTER**.
+
+    ```
+    sudo launchctl stop org.cups.cupsd
+    ```
+
+10. Try to print in color.
 
 **References**
 - [Describes how to set up OS X to print in color to a PCL printer](https://gist.github.com/mrmanc/0182c6b86d68361c6e35)
