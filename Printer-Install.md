@@ -36,6 +36,8 @@ To install the printer at SPLC, scroll down to the section that matches your com
 10. If you are prompted, select **Do not share this printer**.
 11. Click **Finish** to exit.
 
+***
+
 # Mac OS X
 
 Mac OS X computers send printer information via [Postscript](https://www.howtogeek.com/100016/printing-what-is-postscript/) and the [Ricoh Aficio MP 6002](http://support.ricoh.com/bb/html/dr_ut_e/ra/model/mp6002_7502_9002/mp6002_7502_9002en.htm) and [Ricoh Aficio MP C4502](http://support.ricoh.com/bb/html/dr_ut_e/ra/model/mpc450/mpc450en.htm) printers currently running at SPLC do not support Postscript out of the box, even though they have drivers listed on their website.
@@ -89,7 +91,11 @@ We can use the steps above in the [Black & White Installation](https://github.co
             http://docs.brew.sh
         ```
 
-3. ...
+3. **Install Ghostscript.** Copy and paste the following command into **Terminal** and press **ENTER**.
+
+    ```
+    brew install ghostscript
+    ```
 
 **References**
 - [Describes how to set up OS X to print in color to a PCL printer](https://gist.github.com/mrmanc/0182c6b86d68361c6e35)
