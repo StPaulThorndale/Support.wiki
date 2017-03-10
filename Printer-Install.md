@@ -67,4 +67,12 @@ Try using the instructions in the sections below to add the SPLC printers to you
 
 ## Color Installation
 
-**TBD**
+We can use the steps above in the [Black & White Installation](https://github.com/StPaulThorndale/Support/wiki/Printer-Install#black--white-installation) section to install the **Color** printer, however if you use those steps, it will not print in color.
+
+:warning: **At this time, these instructions will print in color, but only for one page. Right now, if you try to print a document with more than one page, it will result in an error. We are trying to fix this.**
+
+...
+
+**References**
+- [Describes how to set up OS X to print in color to a PCL printer](https://gist.github.com/mrmanc/0182c6b86d68361c6e35)
+- [Print window reads "Stopped 'Filter' failed, 1 Page"](https://discussions.apple.com/message/27384624#27384624)
