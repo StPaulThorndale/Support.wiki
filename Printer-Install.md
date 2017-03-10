@@ -97,6 +97,10 @@ We can use the steps above in the [Black & White Installation](https://github.co
     brew install ghostscript
     ```
 
+4. **Install foomatic-rip.** Download the following file and install its contents.
+
+    - [foomatic-rip-4.0.6.230.dmg](https://github.com/StPaulThorndale/Support/releases/download/0.1/foomatic-rip-4.0.6.230.dmg)
+
 **References**
 - [Describes how to set up OS X to print in color to a PCL printer](https://gist.github.com/mrmanc/0182c6b86d68361c6e35)
 - [Print window reads "Stopped 'Filter' failed, 1 Page"](https://discussions.apple.com/message/27384624#27384624)
