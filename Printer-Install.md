@@ -69,9 +69,27 @@ Try using the instructions in the sections below to add the SPLC printers to you
 
 We can use the steps above in the [Black & White Installation](https://github.com/StPaulThorndale/Support/wiki/Printer-Install#black--white-installation) section to install the **Color** printer, however if you use those steps, it will not print in color.
 
-:warning: **At this time, these instructions will print in color, but only for one page. Right now, if you try to print a document with more than one page, it will result in an error. We are trying to fix this.**
+:warning: **At this time, these instructions will print in color, but only for one page. Right now, if you try to print a document with more than one page, it will result in an error. We are trying to fix this.** :warning:
 
-...
+1. **Open Terminal.** In your Mac OS X **Applications** directory, open the **Terminal** app.
+2. **Install Homebrew.** Copy and paste the following command into **Terminal** and press **ENTER**.
+
+    ```
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    ```
+
+    1. When you see the message `Press RETURN to continue or any other key to abort`, press **ENTER**.
+    2. When prompted for your `Password:`, type your computer password and press **ENTER**.
+    3. You will see a lot of output in the terminal window. When you see the following message, this step is completed:
+
+        ```
+        ==> Next steps:
+        - Run `brew help` to get started
+        - Further documentation:
+            http://docs.brew.sh
+        ```
+
+3. ...
 
 **References**
 - [Describes how to set up OS X to print in color to a PCL printer](https://gist.github.com/mrmanc/0182c6b86d68361c6e35)
