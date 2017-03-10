@@ -101,6 +101,17 @@ We can use the steps above in the [Black & White Installation](https://github.co
 
     - [foomatic-rip-4.0.6.230.dmg](https://github.com/StPaulThorndale/Support/releases/download/0.1/foomatic-rip-4.0.6.230.dmg)
 
+5. **Enable CUPS Web Interface.** Copy and paste the following command into **Terminal** and press **ENTER**.
+
+    ```
+    cupsctl WebInterface=yes
+    ```
+
+6. **Install color printer.** Follow the below steps to install the color printer using the CUPS web interface.
+
+    1. Open a web browser and access http://localhost:631/printers/
+    2. Administration -> Add printer -> log in with computer username/password
+
 **References**
 - [Describes how to set up OS X to print in color to a PCL printer](https://gist.github.com/mrmanc/0182c6b86d68361c6e35)
 - [Print window reads "Stopped 'Filter' failed, 1 Page"](https://discussions.apple.com/message/27384624#27384624)
