@@ -40,7 +40,9 @@ Mac OS X computers send printer information via [Postscript](https://www.howtoge
 
 To print from Mac OS X natively, a Postscript card/module would need to be installed on the printers, [as hinted here](https://discussions.apple.com/message/13221220). There is possibly a way to get around this requirement by using the instructions below. Otherwise, a more involved method (like [this one](https://discussions.apple.com/message/26678375#26678375)) would need to be crafted.
 
-Try using the instructions below to add the SPLC printers to your Mac OS X.
+Try using the instructions in the sections below to add the SPLC printers to your Mac OS X.
+
+## Black & White Installation
 
 1. In the top-left corner, click the **Apple Logo --> System Preferences**.
 2. Select **Printers & Scanners**.
@@ -48,29 +50,19 @@ Try using the instructions below to add the SPLC printers to your Mac OS X.
 4. Click the **(+)** symbol to open the **Add** dialog.
 5. At the top of the **Add** dialog, select **IP** and enter the following information:
 
-    - For the **Black & White** printer:
-
-        Parameter|Value
-        ---------|-----
-        **Address**|192.168.75.243
-        **Protocol**|Line Printer Daemon - LPD
-        **Queue**|_blank_
-        **Name**|Ricoh Aficio MP 6002 (B&W)
-        **Location**|_blank_
-        **Use**|Generic PCL Printer
-        **Click the Add button**| 
-
-    - For the **Color** printer:
-
-        Parameter|Value
-        ---------|-----
-        **Address**|192.168.75.244
-        **Protocol**|Line Printer Daemon - LPD
-        **Queue**|_blank_
-        **Name**|Ricoh Aficio MP C4502 (Color)
-        **Location**|_blank_
-        **Use**|Generic PCL Printer
-        **Click the Add button**| 
+    Parameter|Value
+    ---------|-----
+    **Address**|192.168.75.243
+    **Protocol**|Line Printer Daemon - LPD
+    **Queue**|_blank_
+    **Name**|Ricoh Aficio MP 6002 (B&W)
+    **Location**|_blank_
+    **Use**|Generic PCL Printer
+    **Click the Add button**| 
 
 6. If prompted, select the **Duplexer** option and click **OK**.
 7. Try printing a test page to the printer.
+
+## Color Installation
+
+**TBD**
