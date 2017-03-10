@@ -2,6 +2,8 @@ To install the printer at SPLC, scroll down to the section that matches your com
 
 - [Windows](https://github.com/StPaulThorndale/Support/wiki/Printer-Install#windows)
 - [Mac OS X](https://github.com/StPaulThorndale/Support/wiki/Printer-Install#mac-os-x)
+    - [Black & White Installation](https://github.com/StPaulThorndale/Support/wiki/Printer-Install#black--white-installation)
+    - [Color Installation](https://github.com/StPaulThorndale/Support/wiki/Printer-Install#color-installation)
 
 # Windows
 
