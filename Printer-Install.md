@@ -48,7 +48,7 @@ Try using the instructions in the sections below to add the SPLC printers to you
 
 ## Black & White Installation
 
-1. In the top-left corner, click the **Apple Logo --> System Preferences**.
+1. In the top-left corner, click the **Apple Logo -> System Preferences**.
 2. Select **Printers & Scanners**.
 3. If the printer you are trying to add already exists in the list, select it and click the minus **(-)** symbol to remove it.
 4. Click the **(+)** symbol to open the **Add** dialog.
@@ -100,6 +100,8 @@ We can use the steps above in the [Black & White Installation](https://github.co
 4. **Install foomatic-rip.** Download the following file and install its contents.
 
     - [foomatic-rip-4.0.6.230.dmg](https://github.com/StPaulThorndale/Support/releases/download/0.1/foomatic-rip-4.0.6.230.dmg)
+    - Inside the disk image, install **Foomatic-RIP.pkg**
+        - _If you get a message that you cannot install because it is from an unidentified developer, click **OK** and then go to **Apple Logo -> System Preferences -> Security & Privacy** and click **Open Anyway** and continue with the installation._
 
 5. **Enable CUPS Web Interface.** Copy and paste the following command into **Terminal** and press **ENTER**.
 
@@ -107,11 +109,19 @@ We can use the steps above in the [Black & White Installation](https://github.co
     cupsctl WebInterface=yes
     ```
 
+    - _There will not be any output from this command._
+
 6. **Install color printer.** Follow the below steps to install the color printer using the CUPS web interface.
 
-    1. Open a web browser and access http://localhost:631/printers/
-    2. Administration -> Add printer -> log in with computer username/password
+    1. Open a web browser and access http://localhost:631/printers/.
+    2. At the top of the page, click **Administration -> Add printer** and log in with your computer username/password.
+    3. Next to **Other Network Printers**, select `LPD/LPR Host or Printer` and click **Continue**.
+    4. For **Connection**, enter `lpd://192.168.75.244/lp` and click **Continue**.
+    5. For **Name**, enter `RicohColor`, leave all other fields empty and click **Continue**.
+    6. In the **Make** selection box, choose `Generic` and click **Continue**.
+    7. In the **Model** selection box, choose `Generic PCL Laster Printer (en)`. Then download 
 
 **References**
 - [Describes how to set up OS X to print in color to a PCL printer](https://gist.github.com/mrmanc/0182c6b86d68361c6e35)
 - [Print window reads "Stopped 'Filter' failed, 1 Page"](https://discussions.apple.com/message/27384624#27384624)
+- [pxlcolor-Ricoh](http://www.openprinting.org/driver/pxlcolor-Ricoh/)
