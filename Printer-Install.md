@@ -26,10 +26,10 @@ To install the printer at SPLC, scroll down to the section that matches your com
 6. In the **Install From Disk** window, click **Browse**.
 7. Depending on your PC, copy and paste the directory location an administrator provides you into the **File name** field (or, use the **Public Driver** links in the following table). Then select the correct driver for either the **Black & White** or **Color** printer:
 
-        Type|Manufacturer|Printer|Public Driver
-        ----|------------|--------|------
-        **Black & White**|Ricoh|Aficio MP 6002 PCL 6|<ul><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001276/0001276959/V1700/z74378L13.exe" target="_blank">Windows 10 (x64)</a></li><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001276/0001276959/V1700/z74378L13.exe">Windows 8.1 (x64)</a></li></ul>
-        **Color**|Ricoh|Aficio MP C4502 PCL 6|<ul><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001290/0001290904/V1900/z74335L13.exe" target="_blank">Windows 10 (x64)</a></li><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001290/0001290904/V1900/z74335L13.exe">Windows 8.1 (x64)</a></li></ul>
+    Type|Manufacturer|Printer|Driver (Disk)
+    ----|------------|-------|-------------
+    **Black & White**|Ricoh|Aficio MP 6002 PCL 6|<ul><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001276/0001276959/V1700/z74378L13.exe" target="_blank">Windows 10 (x64)</a></li><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001276/0001276959/V1700/z74378L13.exe">Windows 8.1 (x64)</a></li></ul>
+    **Color**|Ricoh|Aficio MP C4502 PCL 6|<ul><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001290/0001290904/V1900/z74335L13.exe" target="_blank">Windows 10 (x64)</a></li><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001290/0001290904/V1900/z74335L13.exe">Windows 8.1 (x64)</a></li></ul>
 
 8. In the **Type a printer name** window, type a name that indicates this is either the **B&W** or **Color** printer and then click **Next**.
 9. The printer will now install. If you are asked, click **Yes/OK** to proceed with the install. 
