@@ -70,9 +70,9 @@ Try using the instructions in the sections below to add the SPLC printers to you
 
 ## Color Installation
 
-We can use the steps above in the [Black & White Installation](https://github.com/StPaulThorndale/Support/wiki/Printer-Install#black--white-installation) section to install the **Color** printer, however if you use those steps, it will not print in color.
+:warning: **We can use the steps above in the [Black & White Installation](#black--white-installation) section to install the **Color** printer, however if you use those steps, it will not print in color.**
 
-:warning: **At this time, these instructions will print in color, but only for one page. Right now, if you try to print a document with more than one page, it will result in an error. We are trying to fix this.** :warning:
+:warning: **At this time, these instructions will print in color, but only for one page. Right now, if you try to print a document with more than one page, it will result in an error. We are trying to fix this.**
 
 1. **Open Terminal.** In your Mac OS X **Applications** directory, open the **Terminal** app.
 2. **Install Homebrew.** Copy and paste the following command into **Terminal** and press **ENTER**.
