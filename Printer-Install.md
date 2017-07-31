@@ -7,11 +7,18 @@ To install the printer at SPLC, scroll down to the section that matches your com
 
 # Windows
 
+1. To install either the **Black & White** or **Color** printers, you will need to download the driver from the internet. Each printer has its own driver. The file you will download is an `*.exe` file. After it is downloaded, you need to run the file and (when prompted) extract the contents onto the computer's **Desktop**. The extracted files will appear in a folder named `z743####`. Links to download the driver files for each printer can be found in the table below:
+
+    Type|Manufacturer|Printer|Driver (Disk)
+    ----|------------|-------|-------------
+    **Black & White**|Ricoh|Aficio MP 6002 PCL 6|<ul><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001276/0001276959/V1700/z74378L13.exe" target="_blank">Windows 10 (x64)</a></li><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001276/0001276959/V1700/z74378L13.exe">Windows 8.1 (x64)</a></li></ul>
+    **Color**|Ricoh|Aficio MP C4502 PCL 6|<ul><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001290/0001290904/V1900/z74335L13.exe" target="_blank">Windows 10 (x64)</a></li><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001290/0001290904/V1900/z74335L13.exe">Windows 8.1 (x64)</a></li></ul>
+
 1. Type **WindowsKey + R** and type `control printers`. Press **Enter**.
-2. Click **Add printer**.
-3. Click **The printer that I want isn't listed**.
-4. Select **Add a printer using a TCP/IP address or hostname** and click **Next**.
-5. In the window titled **Type a printer hostname or IP Address** use the following table as a guide:
+1. Click **Add printer**.
+1. Click **The printer that I want isn't listed**.
+1. Select **Add a printer using a TCP/IP address or hostname** and click **Next**.
+1. In the window titled **Type a printer hostname or IP Address** use the following table for setup:
 
     Parameter|Value
     ---------|-----
@@ -22,18 +29,12 @@ To install the printer at SPLC, scroll down to the section that matches your com
 
     Click **Next**.
 
-5. In the **Install the printer driver** window, click **Have Disk...**
-6. In the **Install From Disk** window, click **Browse**.
-7. Depending on your PC, copy and paste the directory location an administrator provides you into the **File name** field (or, use the **Public Driver** links in the following table). Then select the correct driver for either the **Black & White** or **Color** printer:
-
-    Type|Manufacturer|Printer|Driver (Disk)
-    ----|------------|-------|-------------
-    **Black & White**|Ricoh|Aficio MP 6002 PCL 6|<ul><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001276/0001276959/V1700/z74378L13.exe" target="_blank">Windows 10 (x64)</a></li><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001276/0001276959/V1700/z74378L13.exe">Windows 8.1 (x64)</a></li></ul>
-    **Color**|Ricoh|Aficio MP C4502 PCL 6|<ul><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001290/0001290904/V1900/z74335L13.exe" target="_blank">Windows 10 (x64)</a></li><li><a href="http://support.ricoh.com/bb/pub_e/dr_ut_e/0001290/0001290904/V1900/z74335L13.exe">Windows 8.1 (x64)</a></li></ul>
-
-8. In the **Type a printer name** window, type a name that indicates this is either the **B&W** or **Color** printer and then click **Next**.
-9. The printer will now install. If you are asked, click **Yes/OK** to proceed with the install. 
-10. If you are prompted, select **Do not share this printer**.
+1. In the **Install the printer driver** window, click **Have Disk...**
+1. In the **Install From Disk** window, click **Browse**.
+1. On this step, select the files you extracted from **Step 1** above and click **OK**.
+1. In the **Type a printer name** window, type a name that indicates this is either the **B&W** or **Color** printer and then click **Next**.
+1. The printer will now install. If you are asked, click **Yes/OK** to proceed with the install. 
+1. If you are prompted, select **Do not share this printer**.
 11. Click **Finish** to exit.
 
 ***
