@@ -16,7 +16,7 @@ To install the printer at SPLC, scroll down to the section that matches your com
     Parameter|Value
     ---------|-----
     **Device type**|Autodetect
-    **Hostname or IP address**|`192.168.75.243`
+    **Hostname or IP address**|- Black & White: `192.168.75.243`<br>- Color: `192.168.75.244`
     **Port name**|_Use the same IP Address_
     **Query the printer and automatically select the driver to use**|Uncheck
 
