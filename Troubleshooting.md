@@ -30,4 +30,5 @@ The Windows logon process has failed to spawn a user application. Application na
 
 **References**
 
-[Blank Desktop on Windows Vista or Windows Server 2008](https://support.microsoft.com/en-us/kb/970879)
+- [Blank Desktop on Windows Vista or Windows Server 2008](https://support.microsoft.com/en-us/kb/970879)
+- [Flowdock Thread](https://www.flowdock.com/app/splc/it-support/threads/IanWOr2ps-m3sf2nWtTiHYP-PdY)
