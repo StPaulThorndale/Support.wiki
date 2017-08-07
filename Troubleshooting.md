@@ -1,6 +1,12 @@
 The purpose of this page is to describe troubleshooting symptoms, resolutions, and known issues.
 
-# Able to log in and see mouse, but no desktop or taskbar
+## Table of Contents
+
+- [Able to log in and see mouse, but no desktop or taskbar](#able-to-log-in-and-see-mouse-but-no-desktop-or-taskbar)
+
+***
+
+## Able to log in and see mouse, but no desktop or taskbar
 
 **Symptom:**
 
