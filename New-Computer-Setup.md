@@ -19,6 +19,7 @@ Typically, when a new computer is purchased, the following actions need to be ta
     - [Setup Complete](#setup-complete)
 - [Join Network Domain](#join-network-domain)
 - [Install Antivirus](#install-antivirus)
+- [Install Web Browsers](#install-web-browsers)
 - [Install Word Processing Software](#install-word-processing-software)
 - [Install Printers](#install-printers)
 - [Install Flowdock](#install-flowdock)
@@ -149,6 +150,10 @@ To inventory the new computer, the **Administrator** needs to record the physica
 # Install Antivirus
 
 Ask an administrator how to install **Sophos**.
+
+# Install Web Browsers
+
+Don't use **Internet Explorer/Edge** unless you absolutely need it per application requirements. Install [Chrome](https://www.google.com/chrome/) and [Firefox](https://www.mozilla.org/en-US/firefox/), and set **Chrome** to be the default browser.
 
 # Install Word Processing Software
 
