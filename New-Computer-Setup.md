@@ -4,22 +4,24 @@ Typically, when a new computer is purchased, the following actions need to be ta
 
 - [Verify Operating System Version](#verify-operating-system-version)
 - [Typical Windows 10 Setup Questions and Answers](#typical-windows-10-setup-questions-and-answers)
-    - [Hi there](p#hi-there)
-    - [Let's get connected](#lets-get-connected)
-    - [Get going fast/Customize settings](#get-going-fastcustomize-settings)
-        - [Personalization](#personalization)
-        - [Location](#location)
-        - [Connectivity and error reporting](p#connectivity-and-error-reporting)
-        - [Browser, protection, and update](#browser-protection-and-update)
-    - [Who owns this PC?](#who-owns-this-pc)
-    - [Choose how you'll connect](#choose-how-youll-connect)
-    - [Create an account for this PC](#create-an-account-for-this-pc)
-    - [Welcome to Windows Hello!](#welcome-to-windows-hello)
-    - [Register and Protect](#register-and-protect)
-    - [Setup Complete](#setup-complete)
+  - [Hi there](p#hi-there)
+  - [Let's get connected](#lets-get-connected)
+  - [Get going fast/Customize settings](#get-going-fastcustomize-settings)
+    - [Personalization](#personalization)
+    - [Location](#location)
+    - [Connectivity and error reporting](p#connectivity-and-error-reporting)
+    - [Browser, protection, and update](#browser-protection-and-update)
+  - [Who owns this PC?](#who-owns-this-pc)
+  - [Choose how you'll connect](#choose-how-youll-connect)
+  - [Create an account for this PC](#create-an-account-for-this-pc)
+  - [Welcome to Windows Hello!](#welcome-to-windows-hello)
+  - [Register and Protect](#register-and-protect)
+  - [Setup Complete](#setup-complete)
 - [Join Network Domain](#join-network-domain)
 - [Install Antivirus](#install-antivirus)
 - [Install Web Browsers](#install-web-browsers)
+  - [Favorites](#favorites)
+- [Install Adobe Reader](#install-adobe-reader)
 - [Install Word Processing Software](#install-word-processing-software)
 - [Install Printers](#install-printers)
 - [Install Flowdock](#install-flowdock)
@@ -154,6 +156,19 @@ Ask an administrator how to install **Sophos**.
 # Install Web Browsers
 
 Don't use **Internet Explorer/Edge** unless you absolutely need it per application requirements. Install [Chrome](https://www.google.com/chrome/) and [Firefox](https://www.mozilla.org/en-US/firefox/), and set **Chrome** to be the default browser.
+
+## Favorites
+
+Here are a list of some important browser favorites:
+
+- **GitHub Support:** https://github.com/StPaulThorndale/Support/wiki
+- **IXL:** https://www.ixl.com
+- **St. Paul:** http://stpaulthorndale.com
+- **Praxi (Firefox):** https://app.praxischool.com
+
+# Install Adobe Reader
+
+Go to the [Adobe Reader](https://get.adobe.com/reader/) page and download/install it. This will allow the user to view PDF documents.
 
 # Install Word Processing Software
 
