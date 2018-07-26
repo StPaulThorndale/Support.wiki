@@ -38,3 +38,22 @@ The Windows logon process has failed to spawn a user application. Application na
 
 - [Blank Desktop on Windows Vista or Windows Server 2008](https://support.microsoft.com/en-us/kb/970879)
 - [Flowdock Thread](https://www.flowdock.com/app/splc/it-support/threads/IanWOr2ps-m3sf2nWtTiHYP-PdY)
+
+## atibtmon.exe Error on Windows Startup
+
+**Symptom:**
+
+_You receive an error with `atibtmon.exe Error` at startup on an HP 635 Windows 7 student laptop._
+
+**Resolution:**
+
+1. Right-click Battery
+1. Select **Power Options**
+1. Under **Plans shown on the battery meter**, next to the selected plan, click **Change plan settings**
+1. Click **Change advanced power settings**
+1. Scroll down in the list and expand **ATI Graphics Power Settings**
+1. Expand **ATI Powerplay Settings**
+1. For the **On battery** entry, change the option to **Maximize Performance**
+1. Click **OK** to save the settings and close the Control Panel
+
+You will no longer see the `atibtmon.exe` error after unplugging the AC cable.
